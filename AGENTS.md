@@ -7,7 +7,7 @@ Guidelines for AI agents working in this repository.
 This repository contains **Agent Skills** for AI agents following the [Agent Skills specification](https://agentskills.io/specification.md). It also serves as a **Claude Code plugin marketplace** via `.claude-plugin/marketplace.json`.
 
 - **Name**: Marketing Skills for Impulze.ai
-- **GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+- **GitHub**: [impulze-ai/marketing-agents](https://github.com/impulze-ai/marketing-agents)
 - **Creator**: Corey Haines
 - **License**: MIT
 
