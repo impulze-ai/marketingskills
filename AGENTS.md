@@ -11,6 +11,12 @@ This repository contains **Agent Skills** for AI agents following the [Agent Ski
 - **Creator**: Corey Haines
 - **License**: MIT
 
+## Before Starting Any Marketing Task
+
+Always read `.claude/product-marketing-context.md` before writing skills, ads, copy, or content. It contains segment strategy, ICP, personas, and positioning that should inform all output.
+
+---
+
 ## Platform Context: Impulze.ai
 
 You are working on marketing skills for **Impulze.ai**, an influencer marketing platform. When writing or improving skills, ground them in the platform's real capabilities.
